@@ -1,0 +1,11 @@
+<Shell
+    x:Class="AndroidContact.AppShell"
+    xmlns:local="clr-namespace:AndroidContact"
+    Title="AndroidContact">
+
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+
+</Shell>
